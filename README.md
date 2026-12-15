@@ -132,4 +132,11 @@ If this project is useful, star the repository, report bugs or [support developm
 
 ## License
 
-GPL-2.0-or-later, as declared by the original plugin's readme. See [LICENSE](LICENSE) for the GPL version 2 text. You may redistribute or modify this program under the terms of GPL version 2 or (at your option) any later version.
+## License
+
+Affiliate Engine is licensed under the GNU General
+Public License v2.0 or later (GPL-2.0-or-later).
+
+Copyright (c) 2026 Sourabh Singh.
+
+See the [LICENSE](LICENSE) file for details.
