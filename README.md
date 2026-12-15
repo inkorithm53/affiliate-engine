@@ -32,29 +32,21 @@ Affiliate Engine adds a referral program to a WooCommerce store using its existi
 
 ### Screenshot 5
 
-![Affiliate Engine screenshot 5](screenshots/Screenshot%202026-12-15%20121748.png)
+![Affiliate Engine screenshot 6](screenshots/Screenshot%202026-12-15%20121754.png)
 
 ### Screenshot 6
 
-![Affiliate Engine screenshot 6](screenshots/Screenshot%202026-12-15%20121754.png)
+![Affiliate Engine screenshot 7](screenshots/Screenshot%202026-12-15%20121939.png)
 
 ### Screenshot 7
 
-![Affiliate Engine screenshot 7](screenshots/Screenshot%202026-12-15%20121939.png)
+![Affiliate Engine screenshot 8](screenshots/Screenshot%202026-12-15%20122009.png)
 
 ### Screenshot 8
 
-![Affiliate Engine screenshot 8](screenshots/Screenshot%202026-12-15%20122009.png)
-
-### Screenshot 9
-
 ![Affiliate Engine screenshot 9](screenshots/Screenshot%202026-12-15%20122044.png)
 
-### Screenshot 10
-
-![Affiliate Engine screenshot 10](screenshots/Screenshot%202026-12-15%20122630.png)
-
-### Screenshot 11
+### Screenshot 9
 
 ![Affiliate Engine screenshot 11](screenshots/Screenshot%202026-12-15%20123447.png)
 
